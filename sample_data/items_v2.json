@@ -1,0 +1,10 @@
+{
+  "items": {
+    "투명우산": {"category": "우산", "stock": 2},
+    "고장우산": {"category": "우산", "stock": 0},
+    "보조배터리": {"category": "배터리", "stock": 1},
+    "노트북": {"category": "노트북", "stock": 1}
+  },
+  "loans": [],
+  "log": []
+}
